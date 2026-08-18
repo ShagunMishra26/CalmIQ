@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CalmIQ - AI-Powered Wellness Insights</title>
+    <!-- Critical CSS inline or deferred non-critical assets -->
+    <link rel="stylesheet" href="styles/main.css">
+    <!-- Non-blocking script loading -->
+    <script src="js/app.js" type="module" defer></script>
+</head>
+<body>
+    <header class="app-header">
+        <!-- Testing Feature Branch Workflow -->
+<h1>CalmIQ - AI Dashboard</h1>
+        <p>AI Insights & Mood Tracking</p>
+    </header>
+
+    <main class="dashboard-container">
+        <!-- User Input Section -->
+        <section class="card input-section">
+            <h2>Log Today's Reflection</h2>
+            <form id="reflectionForm">
+                <label for="userReflection">How are you feeling today?</label>
+                <textarea id="userReflection" rows="4" placeholder="Share your thoughts..." required></textarea>
+                <button type="submit" id="submitBtn">Generate Insight</button>
+            </form>
+        </section>
+
+        <!-- Dynamic Insights Section -->
+        <section class="card insights-section" id="insightsCard">
+            <h2>Latest Insight</h2>
+            <div id="insightContent">
+                <p class="placeholder-text">Submit your reflection above to trigger AI analysis.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>&copy; CalmIQ Team. Built with Semantic Web Standards.</p>
+    </footer>
+</body>
+</html>
